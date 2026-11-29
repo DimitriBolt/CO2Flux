@@ -41,7 +41,8 @@ Project_description/sensorDB/Row_data/.temperature-publish.json*
 /Project_description/sensorDB/Row_data/LEO_West_Soil_Temperature/pilot_coverage.csv
 /Project_description/sensorDB/Row_data/LEO_West_Soil_Temperature/provenance.json
 
-# Publish soil-water pH series at LEO depth levels 1–5 and the total outflow.
+# Publish soil-water pH series at LEO depth levels 1–5, total outflow and irrigation.
 /Project_description/sensorDB/Row_data/LEO_West_pH/*
 !/Project_description/sensorDB/Row_data/LEO_West_pH/LEO-W_*_*_[1-5]_pH.parquet
 !/Project_description/sensorDB/Row_data/LEO_West_pH/LEO-W_0_0_0_outflow_pH.parquet
+!/Project_description/sensorDB/Row_data/LEO_West_pH/LEO-W_0_0_0_irrigation_pH.parquet
